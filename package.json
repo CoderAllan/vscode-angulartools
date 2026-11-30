@@ -411,7 +411,7 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.11",
     "@types/vscode": "^1.146.0",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "supports-color": "^11.0.0",
     "ts-loader": "^9.6.2",
     "typescript": "^7.0.2",
@@ -423,7 +423,7 @@
     "@xmldom/xmldom": "^0.9.12",
     "bluebird": "^3.7.2",
     "browserslist": "^4.29.6",
-    "js-base64": "^3.9.7",
+    "js-base64": "^3.9.8",
     "npm-registry-fetch": "^20.0.2",
     "prettify-xml": "^1.2.0",
     "xmlserializer": "^0.6.1"

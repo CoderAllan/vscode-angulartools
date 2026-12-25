@@ -411,12 +411,12 @@
     "@types/mocha": "^10.0.10",
     "@types/node": "^26.6.12",
     "@types/vscode": "^1.150.0",
-    "glob": "^15.0.10",
+    "glob": "^15.0.12",
     "supports-color": "^11.0.0",
     "ts-loader": "^10.0.0",
     "typescript": "^7.1.2",
-    "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3"
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0"
   },
   "dependencies": {
     "@types/xmldom": "^0.1.34",
